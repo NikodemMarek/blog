@@ -160,7 +160,18 @@ One more problem to solve with this setup was the ethernet drivers, since the F4
 
 ## Retrospective after time
 
-TBA: The setup has been running for just a few days, so it is hard to provide any insights about it right now. I'll try to come back and update this section in a few weeks.
+~TBA: The setup has been running for just a few days, so it is hard to provide any insights about it right now. I'll try to come back and update this section in a few weeks.~
+
+Update 2026-12-04:
+
+I had to tweak the setup a bit over time, some things I did were:
+
+- Changing the encryption key for rpool to come from TPM, as frequent remote tweaking and occasional power outages made the requirement to type in password on every boot an big annoyence.
+- Turning on automatic boot on power restored. A cheap and simple fix for the mentioned power outages.
+- Getting rid of most NFS mounts. I realized that it isn't really possible for me to serve media without the access to this server, so I can just skip the layer of abstraction, and pin media services to the host, and reduce network congestion caused by NFS.
+- Turning off atime and other metadata-writing things for tank. The HDDs turned out to be louder than anticipated, and it only generated unnecesary writes.
+
+Besides those few hiccups I've had a little to complain about. The server has been running stable for a few months, serving files without problems, even over asymmetric internet connection. The experience of having virtually unlimited storage (for my usecase) is very liberating, and I'm constantly finding things I have always wanted to store for myself but couldn't fit anywhere. It is still a bit louder than I would like, you can still hear occasional scraping, but making it fully quiet is not really possible, especially not with the Pro HDDs I decided to do with.
 
 ## Final thoughts
 
