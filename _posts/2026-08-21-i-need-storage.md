@@ -160,7 +160,7 @@ One more problem to solve with this setup was the ethernet drivers, since the F4
 
 ## Retrospective after time
 
-~TBA: The setup has been running for just a few days, so it is hard to provide any insights about it right now. I'll try to come back and update this section in a few weeks.~
+~~TBA: The setup has been running for just a few days, so it is hard to provide any insights about it right now. I'll try to come back and update this section in a few weeks.~~
 
 Update 2026-12-04:
 
